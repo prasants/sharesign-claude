@@ -1,8 +1,8 @@
 {
   "name": "sharesign",
   "displayName": "ShareSign",
-  "version": "0.1.8",
-  "description": "Prepare e-signature drafts and private data room plans, research due diligence with citations, prepare reviewed cap table imports, model hypothetical rounds and review blockers across closings, deals, funds, cohorts and clients. Role, plan and approved permissions apply.",
+  "version": "0.1.9",
+  "description": "Prepare e-signature drafts and data rooms, research due diligence, and review cap tables and business workflows. ShareSign records guest visits, page views and downloads for room managers. Individual activity is reviewed on ShareSign.",
   "author": {
     "name": "ShareSign",
     "email": "support@sharesign.co",
@@ -85,8 +85,6 @@
     "deal room",
     "room search",
     "data room permissions",
-    "data room analytics",
-    "viewer activity",
     "investor diligence",
     "data room planning",
     "document research",

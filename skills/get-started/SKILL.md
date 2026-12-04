@@ -3,7 +3,9 @@ name: get-started
 description: Choose a first task for contracts, data rooms, cap tables, fundraising or business operations, and confirm the required business and access.
 ---
 
-Use a procedure in this skill only when it is present. Agreement drafts, authoring, precise corrections, page review and completed-copy filing use prepare-agreement. Room planning, cited room research and diligence use research-room. Viewer activity uses viewer-activity. Signing progress, attention briefings, ownership/imports, hypothetical rounds and closing/deal/fund/cohort/client reviews use company-brief. Load the relevant skill when available; otherwise return a supplied native handover and preserve saved references instead of guessing a procedure. A general briefing is read-only; saved preparation needs its separate requested task and approved permission.
+For individual data-room visitor activity, direct the user to the room’s Activity tab in ShareSign. Do not query room reading reports or raw room audit records, request viewer-analytics access, or retrieve or summarize identifiable guest activity in Claude.
+
+Use a procedure in this skill only when it is present. Agreement drafts, authoring, precise corrections, page review and completed-copy filing use prepare-agreement. Room planning, cited room research and diligence use research-room. Signing progress, attention briefings, ownership/imports, hypothetical rounds and closing/deal/fund/cohort/client reviews use company-brief. Load the relevant skill when available; otherwise return a supplied native handover and preserve saved references instead of guessing a procedure. A general briefing is read-only; saved preparation needs its separate requested task and approved permission.
 
 ## Expanded connection and task selection
 
@@ -34,7 +36,6 @@ Use this recovery branch only for a connected task the person actually requested
 | Prepare agreement text for review | `agreement_authoring` | `documents:read`, `documents:write`, `documents:author` |
 | Review private filing destinations | `completed_filing` | `documents:read`, `rooms:read` |
 | Research data room documents | `room_research` | `rooms:read`, `rooms:search` |
-| Review data room viewer activity | `room_activity` | `rooms:read`, `rooms:analytics` |
 | Prepare a private data room plan | `room_preparation` | `rooms:read`, `rooms:prepare` |
 | Review diligence requests and questions | `room_diligence` | `rooms:read`, `rooms:diligence` |
 | Review ownership and hypothetical rounds | `ownership_analysis` | `cap-table:read` |
@@ -71,11 +72,10 @@ After a deliberately requested connected task's context read succeeds, name the 
 - Draft preparation: prepare an unsent agreement for review.
 - Room reads: browse rooms and their file indexes.
 - Room text search: answer document questions with file and page citations.
-- Separately approved viewer analytics: review observed viewing activity.
 
 Follow an already requested task immediately. Otherwise offer a small choice, without forcing fundraising or creating a business. Read-only use is useful even when optional permissions are declined. Installation alone never authorises creating a draft.
 
-Use the corresponding prepare-agreement, research-room, company-brief or viewer-activity skill. After a first task, give its result and source/review link, rather than another setup instruction. If the person is new, normal ShareSign account setup is at https://sharesign.co. Free, Pro and Business include permanent assistant access with no trial clock. Use fresh connection context for current permissions and limits. Free resource limits and premium feature gates still apply; never extend an offer or imply unlimited use. Public fictional examples at https://sharesign.co/examples are optional.
+Use the corresponding prepare-agreement, research-room or company-brief skill. After a first task, give its result and source/review link, rather than another setup instruction. If the person is new, normal ShareSign account setup is at https://sharesign.co. Free, Pro and Business include permanent assistant access with no trial clock. Use fresh connection context for current permissions and limits. Free resource limits and premium feature gates still apply; never extend an offer or imply unlimited use. Public fictional examples at https://sharesign.co/examples are optional.
 
 If OAuth is cancelled or the setup tab closes, report incomplete setup and perform no write. Do not claim success until a fresh connection context is returned. Desktop callbacks can return to a verified local app address; describe the actual destination without concealing an unverified host.
 

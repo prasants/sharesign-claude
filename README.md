@@ -1,6 +1,6 @@
 # ShareSign for Claude
 
-Unpublished candidate 0.1.8. Its public installation and extra-permission recovery remain unverified.
+Version 0.1.9. Public availability depends on Claude Directory review.
 
 Prepare agreements and private data-room plans, research due diligence with citations, review recorded ownership and hypothetical rounds, and find the next blocker across closings, deals, funds, cohorts and clients.
 
@@ -15,6 +15,10 @@ Use the existing ShareSign connector at `https://sharesign.co/mcp`. Choose the b
 - Review business work: inspect separately approved closing, deal, fund, cohort or client blockers with source links. Prepare the next step before acting on it yourself.
 
 Each skill reads the declared connection's approved business and current effective permissions before connected work. A signing brief from terms supplied in chat can be prepared without a ShareSign connection; it reads and saves no records.
+
+## Data Room Activity
+
+ShareSign records guest visits, page views and downloads as part of the room’s activity record. Room managers can review individual activity in the room’s Activity tab in ShareSign. This plugin’s workflows keep individual room activity out of Claude. The `sharesign.co/mcp` connector has its own connection permissions.
 
 ## Connect deliberately
 
