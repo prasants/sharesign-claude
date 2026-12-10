@@ -1,7 +1,7 @@
 {
   "name": "sharesign",
   "displayName": "ShareSign",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Prepare e-signature drafts and data rooms, research due diligence, and review cap tables and business workflows. ShareSign records guest visits, page views and downloads for room managers. Individual activity is reviewed on ShareSign.",
   "author": {
     "name": "ShareSign",
@@ -164,7 +164,7 @@
     "LP reporting",
     "M&A due diligence"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/icon.png",
   "documentationUrl": "https://sharesign.co/docs/connect#agents",
   "supportUrl": "https://sharesign.co/support",
   "privacyPolicyUrl": "https://sharesign.co/legal/privacy",
