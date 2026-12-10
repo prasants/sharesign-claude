@@ -1,6 +1,6 @@
 # ShareSign for Claude
 
-Version 0.1.9. Public availability depends on Claude Directory review.
+Version 0.1.10. Public availability depends on Claude Directory review.
 
 Prepare agreements and private data-room plans, research due diligence with citations, review recorded ownership and hypothetical rounds, and find the next blocker across closings, deals, funds, cohorts and clients.
 
@@ -32,13 +32,7 @@ Retain the saved operation or proposal ID and recover that exact result after in
 
 ## Installation and availability
 
-Use ShareSign's official Claude directory listing. In Claude Code, install the published package:
-
-```sh
-claude plugin install sharesign@anthropic-plugin-directory --scope local
-```
-
-This command installs the directory's published package, not this local candidate. The directory serves its published version, which may differ from this source. A source push or successful scan is not proof that a candidate is publicly available or verified on every Claude surface. Check the installed version and declared resource before following this source's expanded tasks.
+Find ShareSign in the Claude directory and install the published version from its listing. Check your installed version before using these workflows in Claude.
 
 [Connection guide](https://sharesign.co/docs/connect#agents) · [Support](https://sharesign.co/support) · [Privacy](https://sharesign.co/legal/privacy) · [Terms](https://sharesign.co/legal/terms)
 

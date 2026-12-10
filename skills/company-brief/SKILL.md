@@ -95,18 +95,16 @@ The native share and option imports require a stable holder key, name and person
 
 The following fictional examples demonstrate the accepted column mapping, not the user's records. Each heading maps to the same-named native field. The two Jamie Morgan rows intentionally represent distinct holders; the first price is unknown and the second is explicitly zero.
 
-```csv
-reference,holderKey,holderName,holderKind,className,shares,issuedOn,pricePerShare
-share-001,holder-001,Jamie Morgan,person,Ordinary,3000000,2026-01-06,
-share-002,holder-002,Jamie Morgan,person,Ordinary,2000000,2026-01-06,0
-```
+| reference | holderKey | holderName | holderKind | className | shares | issuedOn | pricePerShare |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| share-001 | holder-001 | Jamie Morgan | person | Ordinary | 3000000 | 2026-01-06 |  |
+| share-002 | holder-002 | Jamie Morgan | person | Ordinary | 2000000 | 2026-01-06 | 0 |
 
 This fictional option grant requires the person's deliberate mapping to an existing plan with sufficient capacity. An option grant does not add issued shares.
 
-```csv
-reference,holderKey,holderName,holderKind,planName,shares,exercisePrice,grantedOn,status,exercised
-option-001,holder-001,Jamie Morgan,person,Employee plan,250000,0.125,2026-02-01,outstanding,0
-```
+| reference | holderKey | holderName | holderKind | planName | shares | exercisePrice | grantedOn | status | exercised |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| option-001 | holder-001 | Jamie Morgan | person | Employee plan | 250000 | 0.125 | 2026-02-01 | outstanding | 0 |
 
 ## Closings, deals, funds, cohorts and clients
 
