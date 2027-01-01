@@ -1,7 +1,7 @@
 {
   "name": "sharesign",
   "displayName": "ShareSign",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Prepare unsent e-signature drafts, check signing progress and research data rooms with citations. ShareSign records guest visits, page views and downloads for room managers. Individual activity is reviewed on ShareSign.",
   "author": {
     "name": "ShareSign",
